@@ -1,0 +1,5 @@
+<resources>
+    <array name="xposedscope">
+        <item>com.android.systemui</item>
+    </array>
+</resources>
